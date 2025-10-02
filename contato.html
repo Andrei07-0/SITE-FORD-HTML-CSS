@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ford - Contato</title>
+    <link rel="stylesheet" href="css/style.css"> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html">
+                <img src="img/logo-ford-256.png" alt="Logomarca da Ford" class="logo">
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="lancamento.html">Lançamento</a></li>
+                    <li><a href="contato.html" class="active">Contato</a></li>
+                </ul>
+            </nav>
+            <div></div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="contato-wrapper">
+            <div class="contato-img">
+                <img src="img/xls 2.2 diesel.jpg" alt="Ford Ranger vermelha">
+            </div>
+            <div class="contato-form">
+                <h2>Envie sua Mensagem</h2>
+                <form action="#" method="POST">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone" required>
+
+                    <label for="tipo-contato">Tipo do Contato:</label>
+                    <select id="tipo-contato" name="tipo-contato" required>
+                        
+                        <option value="0" selected disabled hidden></option>
+                        <option value="elogio">Elogio</option>
+                        <option value="reclamacao">Reclamação</option>
+                        <option value="solicitacao">Solicitação</option>
+                    </select>
+
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+                    <button type="submit" class="btn-enviar">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="social-links">
+                <a href="2025 Ford Motor Company - Todos os direitos reservados"><img src="img/facebook-50.png" alt="Facebook"></a>
+                <a href="https://www.instagram.com/fordbrasil"><img src="img/instagram-logo-50.png" alt="Instagram"></a>
+                <a href="https://www.youtube.com/fordbrasil"><img src="img/youtube-squared-50.png" alt="YouTube"></a>
+            </div>
+            <p>&copy; 2025 Ford Motor Company - Todos os direitos reservados</p>
+            <img src="img/ford-96.png" alt="Logomarca da Ford" class="logo-footer">
+        </div>
+    </footer>
+</body>
+</html>
